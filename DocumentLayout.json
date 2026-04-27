@@ -1,0 +1,521 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\repository\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\repository\\blogcommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\blogcommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\repository\\irepository\\iblogcommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\irepository\\iblogcommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\controllers\\blogcommentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\blogcommentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\repository\\irepository\\iblogpostrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\irepository\\iblogpostrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\models\\dto\\insertblogcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dto\\insertblogcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\repository\\irepository\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\irepository\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\repository\\blogpostrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\blogpostrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\models\\domain\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\domain\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\models\\domain\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\domain\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\models\\dto\\updatecategoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dto\\updatecategoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\repository\\irepository\\itokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\irepository\\itokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\migrations\\authdb\\authdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\migrations\\authdb\\authdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\migrations\\authdb\\20250913163216_initial migration for auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\migrations\\authdb\\20250913163216_initial migration for auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\repository\\irepository\\iimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\irepository\\iimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\repository\\imagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\imagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\models\\domain\\blogimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\domain\\blogimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\models\\dto\\blogimagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dto\\blogimagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\models\\dto\\blogpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dto\\blogpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\migrations\\20250317171818_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\migrations\\20250317171818_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\migrations\\20250615162802_addtitletoblogposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\migrations\\20250615162802_addtitletoblogposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\migrations\\20250621124031_add relationships.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\migrations\\20250621124031_add relationships.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\administrator\\desktop\\cdacproject\\codepulse.api\\codepulse.api\\migrations\\20250623185237_adding blogimage domain model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C275D933-11C4-4628-ABE1-9484F8E85641}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\migrations\\20250623185237_adding blogimage domain model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\TokenRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\TokenRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\TokenRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\TokenRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T18:10:25.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BlogCommentController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Controllers\\BlogCommentController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\BlogCommentController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Controllers\\BlogCommentController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\BlogCommentController.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAqwCoAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T11:05:19.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Program.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Program.cs",
+              "RelativeToolTip": "CodePulse.API\\Program.cs",
+              "ViewState": "AQIAADYAAAAAAAAAAAAAAEUAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:09:01.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BlogCommentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\BlogCommentRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\BlogCommentRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\BlogCommentRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\BlogCommentRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T11:10:57.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAawEYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T11:17:53.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlogPostsController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Controllers\\BlogPostsController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\BlogPostsController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Controllers\\BlogPostsController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\BlogPostsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAE8AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T11:18:33.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IBlogCommentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\IRepository\\IBlogCommentRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\IRepository\\IBlogCommentRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\IRepository\\IBlogCommentRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\IRepository\\IBlogCommentRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAYAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T11:09:55.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IBlogPostRespository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\IRepository\\IBlogPostRespository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\IRepository\\IBlogPostRespository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\IRepository\\IBlogPostRespository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\IRepository\\IBlogPostRespository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T18:09:03.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InsertBlogCommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\DTO\\InsertBlogCommentDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTO\\InsertBlogCommentDto.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\DTO\\InsertBlogCommentDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTO\\InsertBlogCommentDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwA4AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T10:58:43.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\IRepository\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\IRepository\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\IRepository\\ICategoryRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\IRepository\\ICategoryRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T11:08:56.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\Domain\\Category.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\Domain\\Category.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\Domain\\Category.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\Domain\\Category.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T15:46:57.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BlogPost.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\Domain\\BlogPost.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\Domain\\BlogPost.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\Domain\\BlogPost.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\Domain\\BlogPost.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T15:48:13.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BlogPostRespository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\BlogPostRespository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\BlogPostRespository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\BlogPostRespository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\BlogPostRespository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:47:11.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Data\\AuthDBContext.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Data\\AuthDBContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Data\\AuthDBContext.cs",
+              "RelativeToolTip": "CodePulse.API\\Data\\AuthDBContext.cs",
+              "ViewState": "AQIAACgAAAAAAAAAAAAiwEkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T18:25:53.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateCategoryRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\DTO\\UpdateCategoryRequestDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTO\\UpdateCategoryRequestDto.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\DTO\\UpdateCategoryRequestDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTO\\UpdateCategoryRequestDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T11:53:10.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CodePulse.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\appsettings.json",
+              "RelativeToolTip": "CodePulse.API\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-15T14:03:27.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CodePulse.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CodePulse.API\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABoAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-17T15:28:02.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAmwCsAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:27:41.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ITokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\IRepository\\ITokenRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\IRepository\\ITokenRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\IRepository\\ITokenRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\IRepository\\ITokenRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAYAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T18:10:02.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250913163216_Initial Migration For Auth.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\AuthDB\\20250913163216_Initial Migration For Auth.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Migrations\\AuthDB\\20250913163216_Initial Migration For Auth.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\AuthDB\\20250913163216_Initial Migration For Auth.cs",
+              "RelativeToolTip": "CodePulse.API\\Migrations\\AuthDB\\20250913163216_Initial Migration For Auth.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwAcAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:32:16.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthDBContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\AuthDB\\AuthDBContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Migrations\\AuthDB\\AuthDBContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\AuthDB\\AuthDBContextModelSnapshot.cs",
+              "RelativeToolTip": "CodePulse.API\\Migrations\\AuthDB\\AuthDBContextModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADYAAABWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:43:17.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ImageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\ImageRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\ImageRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\ImageRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\ImageRepository.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAqwCwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T19:16:54.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IImageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\IRepository\\IImageRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\IRepository\\IImageRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Repository\\IRepository\\IImageRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\IRepository\\IImageRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T19:14:39.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ImagesController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Controllers\\ImagesController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\ImagesController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Controllers\\ImagesController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\ImagesController.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAIAwwDsAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T18:54:43.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BlogImage.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\Domain\\BlogImage.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\Domain\\BlogImage.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\Domain\\BlogImage.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\Domain\\BlogImage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAIAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T18:47:56.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20250623185237_Adding BlogImage Domain Model.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\20250623185237_Adding BlogImage Domain Model.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Migrations\\20250623185237_Adding BlogImage Domain Model.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\20250623185237_Adding BlogImage Domain Model.cs",
+              "RelativeToolTip": "CodePulse.API\\Migrations\\20250623185237_Adding BlogImage Domain Model.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T18:52:37.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BlogImageDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\DTO\\BlogImageDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTO\\BlogImageDto.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\DTO\\BlogImageDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTO\\BlogImageDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T09:09:02.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20250621124031_Add Relationships.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\20250621124031_Add Relationships.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Migrations\\20250621124031_Add Relationships.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\20250621124031_Add Relationships.cs",
+              "RelativeToolTip": "CodePulse.API\\Migrations\\20250621124031_Add Relationships.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T12:40:32.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BlogPostDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\DTO\\BlogPostDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTO\\BlogPostDto.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Models\\DTO\\BlogPostDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTO\\BlogPostDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T16:07:51.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20250615162802_AddTitleToBlogPosts.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\20250615162802_AddTitleToBlogPosts.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Migrations\\20250615162802_AddTitleToBlogPosts.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\20250615162802_AddTitleToBlogPosts.cs",
+              "RelativeToolTip": "CodePulse.API\\Migrations\\20250615162802_AddTitleToBlogPosts.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAA7wBIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T16:28:02.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20250317171818_Initial Migration.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\20250317171818_Initial Migration.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Migrations\\20250317171818_Initial Migration.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CdacProject\\CodePulse.API\\CodePulse.API\\Migrations\\20250317171818_Initial Migration.cs",
+              "RelativeToolTip": "CodePulse.API\\Migrations\\20250317171818_Initial Migration.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAswB4AAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:42:50.605Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
